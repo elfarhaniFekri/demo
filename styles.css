@@ -118,7 +118,7 @@ svg .fill { fill: currentColor; stroke: none; }
   display: flex; flex-direction: column; justify-content: center; overflow: hidden;
   color: #fff;
 }
-.hero__slides { position: absolute; inset: 0; }
+.hero__slides { position: absolute; inset: 0;}
 .hero__slide { position: absolute; inset: 0; opacity: 0; transition: opacity 1s ease; }
 .hero__slide.active { opacity: 1; }
 .hero__overlay {
