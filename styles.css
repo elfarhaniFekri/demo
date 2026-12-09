@@ -283,6 +283,24 @@ svg .fill { fill: currentColor; stroke: none; }
 
   .footer__inner { flex-direction: column; text-align: center; gap: 12px; }
 }
+@media (max-width: 760px) {
+  /* Show the full key art as a banner under the header, with the text below it */
+  .hero {
+    min-height: 100svh;
+    justify-content: flex-start;
+    padding: calc(72px + 48.83vw + 8px) 0 120px; /* header + image height (500/1024 = 48.83vw) */
+  }
+  .hero__slides { top: 72px; bottom: auto; height: 48.83vw; }
+  .hero__overlay {
+    background: linear-gradient(180deg,
+      rgba(7,13,26,.15) 0,
+      rgba(7,13,26,.15) calc(72px + 36vw),
+      #070d1a calc(72px + 48.83vw));
+  }
+  .hero__content { padding-top: 0; }
+  .hero__title { font-size: clamp(32px, 9.5vw, 40px); }
+  .hero__buttons .btn { flex: 1 1 100%; justify-content: center; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
